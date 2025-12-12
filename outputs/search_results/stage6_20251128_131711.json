@@ -1,0 +1,12 @@
+{
+  "stage": 6,
+  "description": "Ensemble submission generation",
+  "model_paths": [
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_a/weights/best.pt",
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_b/weights/best.pt",
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_c/weights/best.pt"
+  ],
+  "confidence_threshold": 0.31666666666666665,
+  "submission_path": "/home/ooj/CSE 5524/Project/weed-detect/outputs/submissions/submission_ensemble_20251128_131547.csv",
+  "timestamp": "20251128_131547"
+}

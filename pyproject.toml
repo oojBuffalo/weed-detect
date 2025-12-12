@@ -1,0 +1,82 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "weed-detect"
+version = "0.2.0"
+description = "Cotton Weed Detection toolkit for the 3LC Kaggle Competition"
+readme = "README.md"
+requires-python = ">=3.9,<3.12"
+license = {text = "MIT"}
+authors = [
+    {name = "Cotton Weed Detection Team"},
+]
+keywords = [
+    "computer-vision",
+    "object-detection",
+    "yolo",
+    "agriculture",
+    "weed-detection",
+    "3lc",
+    "data-centric-ai",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "3lc-ultralytics>=0.1.0",
+    "pandas>=1.5.0",
+    "pyyaml>=6.0",
+    "torch>=1.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "isort>=5.0",
+    "mypy>=1.0",
+]
+
+[project.urls]
+"Homepage" = "https://kaggle.com/competitions/the-3lc-cotton-weed-detection-challenge"
+"3LC Platform" = "https://3lc.ai"
+"Documentation" = "https://docs.3lc.ai"
+
+[project.scripts]
+weed-train = "weed_detect.main:cmd_train"
+weed-predict = "weed_detect.main:cmd_predict"
+weed-search = "weed_detect.main:cmd_search"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/weed_detect"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/configs",
+    "/README.md",
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py39", "py310", "py311"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true

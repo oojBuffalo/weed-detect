@@ -1,0 +1,30 @@
+{
+  "stage": 4,
+  "description": "Ensemble model training",
+  "model_paths": [
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_a/weights/best.pt",
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_b/weights/best.pt",
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_c/weights/best.pt"
+  ],
+  "model_results": [
+    {
+      "name": "model_a",
+      "config": "best_tuned",
+      "map50": 0.8205878067955817,
+      "weights_path": "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_a/weights/best.pt"
+    },
+    {
+      "name": "model_b",
+      "config": "higher_lr_aggressive",
+      "map50": 0.813366526527597,
+      "weights_path": "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_b/weights/best.pt"
+    },
+    {
+      "name": "model_c",
+      "config": "lower_lr_moderate",
+      "map50": 0.8030822315514062,
+      "weights_path": "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_c/weights/best.pt"
+    }
+  ],
+  "best_individual_map50": 0.8205878067955817
+}

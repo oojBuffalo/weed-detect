@@ -1,0 +1,27 @@
+{
+  "stage": 5,
+  "description": "Confidence threshold optimization",
+  "model_thresholds": {
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_a/weights/best.pt": 0.3,
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_b/weights/best.pt": 0.3,
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_c/weights/best.pt": 0.35
+  },
+  "per_class_thresholds": {
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_a/weights/best.pt": {
+      "0": 0.3,
+      "1": 0.45,
+      "2": 0.45
+    },
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_b/weights/best.pt": {
+      "0": 0.3,
+      "1": 0.25,
+      "2": 0.4
+    },
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_c/weights/best.pt": {
+      "0": 0.2,
+      "1": 0.6,
+      "2": 0.4
+    }
+  },
+  "recommended_ensemble_threshold": 0.31666666666666665
+}

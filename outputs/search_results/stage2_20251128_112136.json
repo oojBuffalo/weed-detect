@@ -1,0 +1,143 @@
+{
+  "stage": 2,
+  "description": "Hyperparameter search",
+  "base_augmentation": "moderate",
+  "best_lr0": 0.001,
+  "best_config": {
+    "lr0": 0.001,
+    "optimizer": "Adam",
+    "weight_decay": 0.0006506099566556864,
+    "box": 8.226060595996064,
+    "cls": 0.6207685843564874,
+    "dropout": 0.2807744357889595
+  },
+  "best_map50": 0.8130053341633549,
+  "lr_sweep_results": [
+    {
+      "lr0": 0.001,
+      "map50": 0.79115639437785
+    },
+    {
+      "lr0": 0.005,
+      "map50": 0.722632250180549
+    },
+    {
+      "lr0": 0.01,
+      "map50": 0.639310424350846
+    },
+    {
+      "lr0": 0.02,
+      "map50": 0.6807763379664422
+    },
+    {
+      "lr0": 0.05,
+      "map50": 0.3061710578860625
+    }
+  ],
+  "random_search_results": [
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "Adam",
+        "weight_decay": 0.0006506099566556864,
+        "box": 8.226060595996064,
+        "cls": 0.6207685843564874,
+        "dropout": 0.2807744357889595
+      },
+      "map50": 0.8130053341633549
+    },
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0015343053837087509,
+        "box": 9.810817392213314,
+        "cls": 0.40884838383174016,
+        "dropout": 0.08570831749824197
+      },
+      "map50": 0.8119714130565946
+    },
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "Adam",
+        "weight_decay": 0.0003510821954512141,
+        "box": 8.516835935015015,
+        "cls": 0.26586877992994096,
+        "dropout": 0.2759892693256308
+      },
+      "map50": 0.8049596025394979
+    },
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "Adam",
+        "weight_decay": 0.0008517218859078193,
+        "box": 6.9244685847675385,
+        "cls": 0.7279869876858669,
+        "dropout": 0.13078993834250666
+      },
+      "map50": 0.8048885110162116
+    }
+  ]
+}

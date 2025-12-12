@@ -1,0 +1,13 @@
+{
+  "model_paths": [
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_a/weights/best.pt",
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_b/weights/best.pt",
+    "/home/ooj/CSE 5524/Project/weed-detect/runs/ensemble_model_c/weights/best.pt"
+  ],
+  "model_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "wbf_iou_threshold": 0.55
+}

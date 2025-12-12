@@ -1,0 +1,148 @@
+# =============================================================================
+# Cotton Weed Detection Configuration
+# =============================================================================
+# Edit this file to customize training settings.
+# All paths are relative to project root.
+#
+# Competition Rules (Enforced):
+#   - YOLOv8n model only
+#   - 640 image input size (cannot be changed)
+#   - No ensembles or larger models
+
+# -----------------------------------------------------------------------------
+# 3LC Project Settings
+# -----------------------------------------------------------------------------
+tlc:
+  project_name: kaggle_cotton_weed_detection
+  dataset_name: cotton_weed_det3
+  
+  # Table URLs: Set these after registering tables or editing in Dashboard
+  # Leave as null to load by name (gets latest version automatically)
+  train_table_url: "/home/ooj/.local/share/3LC/projects/kaggle_cotton_weed_detection/datasets/cotton_weed_det3/tables/CreatedBoundingBoxX45ScaledBoundingBoxesX43EditedBoundingBoxX22DeleteX5MovedBoundingBoxesX3"
+  val_table_url: "/home/ooj/.local/share/3LC/projects/kaggle_cotton_weed_detection/datasets/cotton_weed_det3/tables/cotton_weed_det3-val1"
+  
+  # Embedding dimension for 3LC Dashboard visualization
+  image_embeddings_dim: 2
+
+# -----------------------------------------------------------------------------
+# Training Configuration
+# -----------------------------------------------------------------------------
+training:
+  # Run identification
+  run_name: yolov8n_baseline
+  run_description: Baseline training run
+  
+  # Core hyperparameters
+  epochs: 50
+  batch_size: 64
+  image_size: 640  # FIXED - Do not change
+  
+  # Optimizer settings
+  optimizer: AdamW  # Options: SGD, Adam, AdamW, NAdam, RAdam
+  lr0: 0.01         # Initial learning rate
+  lrf: 0.01         # Final LR = lr0 * lrf
+  momentum: 0.937   # SGD momentum / Adam beta1
+  weight_decay: 0.0005
+  
+  # Learning rate warmup
+  warmup_epochs: 3.0
+  warmup_momentum: 0.8
+  warmup_bias_lr: 0.1
+  
+  # Training behavior
+  patience: 20      # Early stopping patience (0 to disable)
+  workers: 4        # DataLoader workers
+  device: 0         # GPU device (0, 1, ... or 'cpu')
+  
+  # Loss weights (adjust to emphasize detection vs classification)
+  box: 7.5          # Box loss weight
+  cls: 0.5          # Classification loss weight
+  dfl: 1.5          # Distribution focal loss weight
+  
+  # Regularization
+  dropout: 0.0
+  label_smoothing: 0.0
+  
+  # Validation and plotting
+  val: true
+  plots: true
+
+# -----------------------------------------------------------------------------
+# Data Augmentation
+# -----------------------------------------------------------------------------
+# Preset options: Use AugmentationConfig.minimal(), .moderate(), or .aggressive()
+# Or customize individual parameters below.
+augmentation:
+  enabled: true
+  
+  # Mosaic: Combines 4 images (excellent for small objects)
+  mosaic: 1.0
+  close_mosaic: 10  # Disable mosaic for last N epochs
+  
+  # Mixup: Blends two images
+  mixup: 0.05
+  
+  # Copy-paste: Copies objects between images (good for class imbalance)
+  copy_paste: 0.0
+  
+  # HSV color augmentation
+  hsv_h: 0.015      # Hue (keep small for plants)
+  hsv_s: 0.5        # Saturation
+  hsv_v: 0.3        # Brightness
+  
+  # Geometric transforms
+  degrees: 10.0     # Rotation (+/- degrees)
+  translate: 0.1    # Translation
+  scale: 0.5        # Scale variation
+  shear: 2.0        # Shear angle
+  perspective: 0.0  # Perspective warp
+  
+  # Flip (vertical disabled - plants grow upward)
+  fliplr: 0.5       # Horizontal flip
+  flipud: 0.0       # Vertical flip - disabled for agriculture
+  
+  # Random erasing
+  erasing: 0.0
+
+# -----------------------------------------------------------------------------
+# Inference Settings
+# -----------------------------------------------------------------------------
+inference:
+  confidence_threshold: 0.25
+  iou_threshold: 0.7
+  max_det: 300
+  device: 0
+
+# -----------------------------------------------------------------------------
+# Paths (relative to project root)
+# -----------------------------------------------------------------------------
+paths:
+  data_dir: data
+  configs_dir: configs
+  models_dir: models
+  outputs_dir: outputs
+  runs_dir: runs
+  
+  # Dataset structure
+  dataset_yaml: dataset.yaml
+  train_images: train/images
+  train_labels: train/labels
+  val_images: val/images
+  val_labels: val/labels
+  test_images: test/images
+  
+  # Output subdirectories
+  predictions_dir: predictions
+  submissions_dir: submissions
+  submission_file: submission.csv
+  
+  # Pretrained weights
+  pretrained_weights: yolov8n.pt
+
+# -----------------------------------------------------------------------------
+# Class Information (Fixed for Competition)
+# -----------------------------------------------------------------------------
+class_names:
+  - Carpetweed
+  - Morning Glory
+  - Palmer Amaranth

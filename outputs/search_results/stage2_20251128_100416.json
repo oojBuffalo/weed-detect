@@ -1,0 +1,169 @@
+{
+  "stage": 2,
+  "description": "Hyperparameter search",
+  "base_augmentation": "moderate",
+  "best_lr0": 0.001,
+  "best_config": {
+    "lr0": 0.001,
+    "optimizer": "AdamW",
+    "weight_decay": 0.004731316265146503,
+    "box": 6.092213634576158,
+    "cls": 0.3114189641585221,
+    "dropout": 0.041923735490003666
+  },
+  "best_map50": 0.7723297466858181,
+  "lr_sweep_results": [
+    {
+      "lr0": 0.001,
+      "map50": 0.79115639437785
+    },
+    {
+      "lr0": 0.005,
+      "map50": 0.722632250180549
+    },
+    {
+      "lr0": 0.01,
+      "map50": 0.639310424350846
+    },
+    {
+      "lr0": 0.02,
+      "map50": 0.6807763379664422
+    },
+    {
+      "lr0": 0.05,
+      "map50": 0.3061710578860625
+    }
+  ],
+  "random_search_results": [
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.004731316265146503,
+        "box": 6.092213634576158,
+        "cls": 0.3114189641585221,
+        "dropout": 0.041923735490003666
+      },
+      "map50": 0.7723297466858181
+    },
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.004731316265146503,
+        "box": 6.092213634576158,
+        "cls": 0.3114189641585221,
+        "dropout": 0.041923735490003666
+      },
+      "map50": 0.7723297466858181
+    },
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.004731316265146503,
+        "box": 6.092213634576158,
+        "cls": 0.3114189641585221,
+        "dropout": 0.041923735490003666
+      },
+      "map50": 0.7723297466858181
+    },
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.004731316265146503,
+        "box": 6.092213634576158,
+        "cls": 0.3114189641585221,
+        "dropout": 0.041923735490003666
+      },
+      "map50": 0.7723297466858181
+    },
+    {
+      "config": {
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "mixup": 0.05,
+        "copy_paste": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.5,
+        "hsv_v": 0.3,
+        "degrees": 10.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 2.0,
+        "perspective": 0.0,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "erasing": 0.0,
+        "lr0": 0.001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.004731316265146503,
+        "box": 6.092213634576158,
+        "cls": 0.3114189641585221,
+        "dropout": 0.041923735490003666
+      },
+      "map50": 0.7723297466858181
+    }
+  ]
+}
