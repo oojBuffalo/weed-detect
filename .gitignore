@@ -30,12 +30,11 @@ htmlcov/
 # Editor / OS files
 .vscode/
 .idea/
+.cursor/
 .DS_Store
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Project data and artifacts
-# data/*.zip
-# data/*.7z
-# *.pt
+# Auto-downloaded pretrained checkpoints (ultralytics fetches these on demand)
+/*.pt

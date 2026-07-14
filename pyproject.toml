@@ -5,12 +5,12 @@ build-backend = "hatchling.build"
 [project]
 name = "weed-detect"
 version = "0.2.0"
-description = "Cotton Weed Detection toolkit for the 3LC Kaggle Competition"
+description = "Data-centric YOLOv8n toolkit for the 3LC Cotton Weed Detection Challenge"
 readme = "README.md"
 requires-python = ">=3.9,<3.12"
 license = {text = "MIT"}
 authors = [
-    {name = "Cotton Weed Detection Team"},
+    {name = "Elijah Wilt", email = "elijahwilt.dev@gmail.com"},
 ]
 keywords = [
     "computer-vision",
@@ -48,9 +48,9 @@ dev = [
 ]
 
 [project.urls]
-"Homepage" = "https://kaggle.com/competitions/the-3lc-cotton-weed-detection-challenge"
+"Homepage" = "https://github.com/oojBuffalo/weed-detect"
+"Competition" = "https://kaggle.com/competitions/the-3lc-cotton-weed-detection-challenge"
 "3LC Platform" = "https://3lc.ai"
-"Documentation" = "https://docs.3lc.ai"
 
 [project.scripts]
 weed-train = "weed_detect.main:cmd_train"

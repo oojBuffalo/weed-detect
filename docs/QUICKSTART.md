@@ -140,7 +140,7 @@ uv run python -m weed_detect.main runs --compare v1_baseline v2_fixed
 
 ## Next Steps
 
-- Read the full [README.md](README.md) for detailed documentation
+- Read the [usage guide](USAGE.md) for the full Python API and CLI reference
 - Explore pseudo-ensembles for final submissions
 - Try per-class threshold optimization
 
